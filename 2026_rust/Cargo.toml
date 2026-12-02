@@ -1,0 +1,25 @@
+[package]
+name = "advent-of-code-2026"
+description = "AOC"
+version = "0.1.0"
+edition = "2024"
+repository = "https://github.com/Marciland/advent-of-code"
+categories = ["advent-of-code"]
+keywords = ["advent-of-code"]
+license = "MIT"
+readme = "README.md"
+
+[lints.clippy]
+correctness = "deny"
+suspicious = "deny"
+style = "deny"
+complexity = "deny"
+perf = "deny"
+pedantic = "deny"
+nursery = "deny"
+cargo = "deny"
+unwrap_used = "deny"
+
+[lints.rust]
+unsafe_code = "forbid"
+warnings = "deny"
