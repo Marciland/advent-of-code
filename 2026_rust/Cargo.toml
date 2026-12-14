@@ -9,6 +9,11 @@ keywords = ["advent-of-code"]
 license = "MIT"
 readme = "README.md"
 
+[dependencies]
+itertools = { version = "0.16.0", default-features = false, features = [
+    "use_alloc",
+] }
+
 [lints.clippy]
 correctness = "deny"
 suspicious = "deny"
